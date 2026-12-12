@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+header {
+    background: #080808;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #c49a52;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c49a52;
+}
+
+.hero {
+    min-height: 480px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #080808 20%, #080808cc),
+    url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1400")
+    center/cover;
+}
+
+.tagline {
+    color: #c49a52;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 1.7;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #c49a52;
+    color: black;
+    border: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.main-btn:hover {
+    background: #e0b86f;
+}
+
+.booking, .cancel {
+    max-width: 650px;
+    margin: 70px auto;
+    padding: 35px;
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+form label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #ddd;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    background: #292929;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #c49a52;
+}
+
+.time-slots {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0 25px;
+}
+
+.time-slot {
+    padding: 12px 16px;
+    border: 1px solid #c49a52;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.time-slot:hover,
+.time-slot.selected {
+    background: #c49a52;
+    color: black;
+}
+
+.time-slot:disabled {
+    background: #333;
+    border-color: #444;
+    color: #777;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+
+#bookingForm .main-btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+#message, #cancelMessage {
+    text-align: center;
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+.appointments {
+    max-width: 850px;
+    margin: 70px auto;
+    padding: 20px;
+}
+
+.appointment-card {
+    background: #222;
+    border: 1px solid #444;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 7px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.cancel-btn {
+    width: 100%;
+    padding: 14px;
+    background: #a83d3d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.cancel-btn:hover {
+    background: #d34c4c;
+}
+
+footer {
+    background: #080808;
+    text-align: center;
+    padding: 35px 15px;
+    color: #aaa;
+    line-height: 2;
+}
+
+footer h3 {
+    color: #c49a52;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero {
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .booking, .cancel {
+        margin: 35px 15px;
+        padding: 22px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Barber - Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ELITE<span>BARBER</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#booking">Book Appointment</a>
+        <a href="#cancel">Cancel Booking</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p class="tagline">LOOK GOOD. FEEL CONFIDENT.</p>
+        <h1>Your Style,<br>Our Passion.</h1>
+        <p>Book your next haircut online. Choose your date
+        and available time slot.</p>
+        <a href="#booking" class="main-btn">Book Now</a>
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <h2>Book Your Appointment</h2>
+    <p class="subtitle">Select your service and preferred time.</p>
+
+    <form id="bookingForm">
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="03XXXXXXXXX"
+        pattern="[0-9+() -]{10,16}" required>
+
+        <label>Select Service</label>
+        <select id="service" required>
+            <option value="">Choose Service</option>
+            <option>Haircut</option>
+            <option>Beard Trim</option>
+            <option>Haircut + Beard</option>
+            <option>Hair Styling</option>
+        </select>
+
+        <label>Appointment Date</label>
+        <input type="date" id="date" required>
+
+        <label>Available Time</label>
+        <div id="timeSlots" class="time-slots">
+            Select a date first.
+        </div>
+
+        <button type="submit" class="main-btn">
+            Confirm Appointment
+        </button>
+    </form>
+
+    <div id="message"></div>
+</section>
+
+<section class="appointments">
+    <h2>Upcoming Appointments</h2>
+    <div id="appointmentList"></div>
+</section>
+
+<section class="cancel" id="cancel">
+    <h2>Cancel Appointment</h2>
+    <p class="subtitle">Enter your booking ID and phone number.</p>
+
+    <form id="cancelForm">
+        <label>Booking ID</label>
+        <input type="text" id="cancelId"
+        placeholder="Enter Booking ID" required>
+
+        <label>Phone Number</label>
+        <input type="tel" id="cancelPhone"
+        placeholder="Enter phone number" required>
+
+        <button type="submit" class="cancel-btn">
+            Cancel Appointment
+        </button>
+    </form>
+
+    <div id="cancelMessage"></div>
+</section>
+
+<footer>
+    <h3>ELITE BARBER</h3>
+    <p>Professional Haircut & Grooming Services</p>
+    <p>© 2026 Elite Barber. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
